@@ -103,7 +103,7 @@ Here is the breakdown of the top-paying data analyst roles in 2023:
   of Analytics, indicating a wide spectrum of specialisation and
   seniority within the field.
 
-![Top Paying Jobs](Assests\top10_da_salaries.png)
+![Top Paying Jobs](Assests/top10_da_salaries.png)
 *This Visualization was created with the help of Claude AI.*
 ---
 
@@ -155,7 +155,7 @@ Key findings from the top 10 roles:
 While other skills like R, Pandas, and Snowflake show varying
 degrees of demand across the top roles.
 
-![Top Paying Job Skills](Assests\top_skills_da.png)
+![Top Paying Job Skills](Assests/top_skills_da.png)
 *This Visualization was created with the help of Claude AI.*
 ---
 
@@ -308,7 +308,7 @@ Key findings:
 - Cloud and big data tools reward specialisation with higher pay,
   but serve as a second layer after the fundamentals are solid.
 
-![Most Optimal Skills](Assests\optimal_skills_da.png)
+![Most Optimal Skills](Assests/optimal_skills_da.png)
 *This Visualization was created with the help of Claude AI.*
 ---
 
